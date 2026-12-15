@@ -1,0 +1,1011 @@
+{
+ "omdb": {
+  "_note": "Real OMDb responses captured on 2026-12-15 (details use plot=full; search lists are trimmed to the first few results). Used by the tests instead of live network calls.",
+  "details": {
+   "tt1375666": {
+    "Title": "Inception",
+    "Year": "2010",
+    "Rated": "PG-13",
+    "Released": "16 Jul 2010",
+    "Runtime": "148 min",
+    "Genre": "Adventure, Sci-Fi, Thriller",
+    "Director": "Christopher Nolan",
+    "Writer": "Christopher Nolan",
+    "Actors": "Leonardo DiCaprio, Joseph Gordon-Levitt, Elliot Page",
+    "Plot": "Dom Cobb is a skilled thief, the absolute best in the dangerous art of extraction, stealing valuable secrets from deep within the subconscious during the dream state, when the mind is at its most vulnerable. Cobb's rare ability has made him a coveted player in this treacherous new world of corporate espionage, but it has also made him an international fugitive and cost him everything he has ever loved. Now Cobb is being offered a chance at redemption. One last job could give him his life back but only if he can accomplish the impossible, inception. Instead of the perfect heist, Cobb and his team of specialists have to pull off the reverse: their task is not to steal an idea, but to plant one. If they succeed, it could be the perfect crime. But no amount of careful planning or expertise can prepare the team for the dangerous enemy that seems to predict their every move. An enemy that only Cobb could have seen coming.",
+    "Language": "English, Japanese, French",
+    "Country": "United Kingdom, United States",
+    "Awards": "Won 4 Oscars. 160 wins & 220 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Ratings": [
+     {
+      "Source": "Internet Movie Database",
+      "Value": "8.8/10"
+     },
+     {
+      "Source": "Rotten Tomatoes",
+      "Value": "86%"
+     },
+     {
+      "Source": "Metacritic",
+      "Value": "74/100"
+     }
+    ],
+    "Metascore": "74",
+    "imdbRating": "8.8",
+    "imdbVotes": "2,877,173",
+    "imdbID": "tt1375666",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$292,587,330",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+   },
+   "tt15398776": {
+    "Title": "Oppenheimer",
+    "Year": "2023",
+    "Rated": "R",
+    "Released": "21 Jul 2023",
+    "Runtime": "180 min",
+    "Genre": "Biography, Drama, History",
+    "Director": "Christopher Nolan",
+    "Writer": "Christopher Nolan, Kai Bird, Martin Sherwin",
+    "Actors": "Cillian Murphy, Emily Blunt, Matt Damon",
+    "Plot": "A dramatization of the life story of J. Robert Oppenheimer, the physicist who had a large hand in the development of the atomic bomb, thus helping end World War 2. We see his life from university days all the way to post-WW2, where his fame saw him embroiled in political machinations.",
+    "Language": "English, German, Italian, Dutch",
+    "Country": "United States, United Kingdom",
+    "Awards": "Won 7 Oscars. 370 wins & 378 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BN2JkMDc5MGQtZjg3YS00NmFiLWIyZmQtZTJmNTM5MjVmYTQ4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Ratings": [
+     {
+      "Source": "Internet Movie Database",
+      "Value": "8.2/10"
+     },
+     {
+      "Source": "Rotten Tomatoes",
+      "Value": "93%"
+     },
+     {
+      "Source": "Metacritic",
+      "Value": "90/100"
+     }
+    ],
+    "Metascore": "90",
+    "imdbRating": "8.2",
+    "imdbVotes": "1,103,487",
+    "imdbID": "tt15398776",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$330,078,895",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+   },
+   "tt29258696": {
+    "Title": "Madness Inception",
+    "Year": "2022",
+    "Rated": "N/A",
+    "Released": "26 Dec 2022",
+    "Runtime": "N/A",
+    "Genre": "Action",
+    "Director": "N/A",
+    "Writer": "Tu Lo",
+    "Actors": "Gal Gado, Steve Seaga",
+    "Plot": "N/A",
+    "Language": "N/A",
+    "Country": "N/A",
+    "Awards": "N/A",
+    "Poster": "N/A",
+    "Ratings": [],
+    "Metascore": "N/A",
+    "imdbRating": "N/A",
+    "imdbVotes": "53",
+    "imdbID": "tt29258696",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "N/A",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+   },
+   "tt0468569": {
+    "Title": "The Dark Knight",
+    "Year": "2008",
+    "Rated": "PG-13",
+    "Released": "18 Jul 2008",
+    "Runtime": "152 min",
+    "Genre": "Crime, Thriller",
+    "Director": "Christopher Nolan",
+    "Writer": "Jonathan Nolan, Christopher Nolan, David S. Goyer",
+    "Actors": "Christian Bale, Heath Ledger, Aaron Eckhart",
+    "Plot": "Set within a year after the events of Batman Begins (2005), Batman, Lieutenant James Gordon, and new District Attorney Harvey Dent successfully begin to round up the criminals that plague Gotham City, until a mysterious and sadistic criminal mastermind known only as \"The Joker\" appears in Gotham, creating a new wave of chaos. Batman's struggle against The Joker becomes deeply personal, forcing him to \"confront everything he believes\" and improve his technology to stop him. A love triangle develops between Bruce Wayne, Dent, and Rachel Dawes.",
+    "Language": "English, Mandarin",
+    "Country": "United States, United Kingdom",
+    "Awards": "Won 2 Oscars. 164 wins & 165 nominations total",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Ratings": [
+     {
+      "Source": "Internet Movie Database",
+      "Value": "9.1/10"
+     },
+     {
+      "Source": "Rotten Tomatoes",
+      "Value": "94%"
+     },
+     {
+      "Source": "Metacritic",
+      "Value": "85/100"
+     }
+    ],
+    "Metascore": "85",
+    "imdbRating": "9.1",
+    "imdbVotes": "3,236,507",
+    "imdbID": "tt0468569",
+    "Type": "movie",
+    "DVD": "N/A",
+    "BoxOffice": "$534,987,076",
+    "Production": "N/A",
+    "Website": "N/A",
+    "Response": "True"
+   }
+  },
+  "search_inception": {
+   "Search": [
+    {
+     "Title": "Inception",
+     "Year": "2010",
+     "imdbID": "tt1375666",
+     "Type": "movie",
+     "Poster": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_QL75_UX380_CR0,0,380,562_.jpg"
+    },
+    {
+     "Title": "Inception: The Cobol Job",
+     "Year": "2010",
+     "imdbID": "tt5295894",
+     "Type": "movie",
+     "Poster": "https://m.media-amazon.com/images/M/MV5BMjE0NGIwM2EtZjQxZi00ZTE5LWExN2MtNDBlMjY1ZmZkYjU3XkEyXkFqcGdeQXVyNjMwNzk3Mjk@._V1_SX300.jpg"
+    },
+    {
+     "Title": "The Crack: Inception",
+     "Year": "2019",
+     "imdbID": "tt6793710",
+     "Type": "movie",
+     "Poster": "https://m.media-amazon.com/images/M/MV5BZTc4MDliNjAtYmU4YS00NmQzLWEwNjktYTQ2MGFjNDc5MDhlXkEyXkFqcGc@._V1_SX300.jpg"
+    },
+    {
+     "Title": "Madness Inception",
+     "Year": "2022",
+     "imdbID": "tt29258696",
+     "Type": "movie",
+     "Poster": "N/A"
+    },
+    {
+     "Title": "Inception: 4Movie Premiere Special",
+     "Year": "2010",
+     "imdbID": "tt1686778",
+     "Type": "movie",
+     "Poster": "N/A"
+    }
+   ],
+   "totalResults": "42",
+   "Response": "True"
+  },
+  "search_batman": {
+   "Search": [
+    {
+     "Title": "Batman Begins",
+     "Year": "2005",
+     "imdbID": "tt0372784",
+     "Type": "movie",
+     "Poster": "https://m.media-amazon.com/images/M/MV5BMzA2NDQzZDEtNDU5Ni00YTlkLTg2OWEtYmQwM2Y1YTBjMjFjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg"
+    },
+    {
+     "Title": "The Batman",
+     "Year": "2022",
+     "imdbID": "tt1877830",
+     "Type": "movie",
+     "Poster": "https://m.media-amazon.com/images/M/MV5BMmU5NGJlMzAtMGNmOC00YjJjLTgyMzUtNjAyYmE4Njg5YWMyXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg"
+    },
+    {
+     "Title": "Batman v Superman: Dawn of Justice",
+     "Year": "2016",
+     "imdbID": "tt2975590",
+     "Type": "movie",
+     "Poster": "https://m.media-amazon.com/images/M/MV5BZTJkYjdmYjYtOGMyNC00ZGU1LThkY2ItYTc1OTVlMmE2YWY1XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg"
+    },
+    {
+     "Title": "Batman",
+     "Year": "1989",
+     "imdbID": "tt0096895",
+     "Type": "movie",
+     "Poster": "https://m.media-amazon.com/images/M/MV5BYzZmZWViM2EtNzhlMi00NzBlLWE0MWEtZDFjMjk3YjIyNTBhXkEyXkFqcGc@._V1_QL75_UX380_CR0,3,380,562_.jpg"
+    }
+   ],
+   "totalResults": "533",
+   "Response": "True"
+  },
+  "search_notfound": {
+   "Response": "False",
+   "Error": "Movie not found!"
+  },
+  "error_invalid_key": {
+   "Response": "False",
+   "Error": "Invalid API key!"
+  }
+ },
+ "genres": {
+  "genres": [
+   "Action",
+   "Adventure",
+   "Animation",
+   "Comedy",
+   "Crime",
+   "Documentary",
+   "Drama",
+   "Family",
+   "Fantasy",
+   "History",
+   "Horror",
+   "Music",
+   "Mystery",
+   "Romance",
+   "Science Fiction",
+   "Thriller",
+   "War",
+   "Western"
+  ]
+ },
+ "similar_inception": {
+  "imdbID": "tt1375666",
+  "source": "catalog",
+  "movies": [
+   {
+    "imdbID": "tt0209144",
+    "title": "Memento",
+    "year": "2000",
+    "poster": "https://image.tmdb.org/t/p/w342/fQMSaP88cf1nz4qwuNEEFtazuDM.jpg",
+    "rating": 8.1,
+    "overview": "Suffering short-term memory loss after a head injury, Leonard Shelby embarks on a grim quest to find the lowlife who murdered his wife in this gritty, complex thriller that...",
+    "genres": [
+     "Mystery",
+     "Thriller"
+    ],
+    "similarity": 0.197,
+    "matchPercent": 75,
+    "matchLabel": "Great match",
+    "reasons": [
+     "Same director: Christopher Nolan",
+     "Similar themes: loss",
+     "Shared genres: Mystery, Thriller"
+    ]
+   },
+   {
+    "imdbID": "tt1345836",
+    "title": "The Dark Knight Rises",
+    "year": "2012",
+    "poster": "https://image.tmdb.org/t/p/w342/dEYnvnUfXrqvqeRSqvIEtmzhoA8.jpg",
+    "rating": 7.6,
+    "overview": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by...",
+    "genres": [
+     "Action",
+     "Crime",
+     "Drama",
+     "Thriller"
+    ],
+    "similarity": 0.1956,
+    "matchPercent": 74,
+    "matchLabel": "Good match",
+    "reasons": [
+     "Same director: Christopher Nolan",
+     "Also stars Tom Hardy",
+     "Similar themes: hero, crime"
+    ]
+   },
+   {
+    "imdbID": "tt0816692",
+    "title": "Interstellar",
+    "year": "2014",
+    "poster": "https://image.tmdb.org/t/p/w342/nBNZadXqJSdt05SHLqgT0HuC5Gm.jpg",
+    "rating": 8.1,
+    "overview": "Interstellar chronicles the adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast...",
+    "genres": [
+     "Adventure",
+     "Drama",
+     "Science Fiction"
+    ],
+    "similarity": 0.1803,
+    "matchPercent": 70,
+    "matchLabel": "Good match",
+    "reasons": [
+     "Same director: Christopher Nolan",
+     "Shared genres: Adventure, Science Fiction"
+    ]
+   },
+   {
+    "imdbID": "tt0468569",
+    "title": "The Dark Knight",
+    "year": "2008",
+    "poster": "https://image.tmdb.org/t/p/w342/1hRoyzDtpgMU7Dz4JF22RANzQO7.jpg",
+    "rating": 8.3,
+    "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal...",
+    "genres": [
+     "Drama",
+     "Action",
+     "Crime",
+     "Thriller"
+    ],
+    "similarity": 0.1785,
+    "matchPercent": 69,
+    "matchLabel": "Good match",
+    "reasons": [
+     "Same director: Christopher Nolan",
+     "Similar themes: hero, crime",
+     "Shared genres: Action, Thriller"
+    ]
+   },
+   {
+    "imdbID": "tt0482571",
+    "title": "The Prestige",
+    "year": "2006",
+    "poster": "https://image.tmdb.org/t/p/w342/5MXyQfz8xUP3dIFPTubhTsbFY6N.jpg",
+    "rating": 8.0,
+    "overview": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly...",
+    "genres": [
+     "Drama",
+     "Mystery",
+     "Thriller"
+    ],
+    "similarity": 0.1778,
+    "matchPercent": 69,
+    "matchLabel": "Good match",
+    "reasons": [
+     "Same director: Christopher Nolan",
+     "Shared genres: Mystery, Thriller"
+    ]
+   },
+   {
+    "imdbID": "tt0372784",
+    "title": "Batman Begins",
+    "year": "2005",
+    "poster": "https://image.tmdb.org/t/p/w342/dr6x4GyyegBWtinPBzipY02J2lV.jpg",
+    "rating": 7.5,
+    "overview": "Driven by tragedy, billionaire Bruce Wayne dedicates his life to uncovering and defeating the corruption that plagues his home, Gotham City.  Unable to work within the system,...",
+    "genres": [
+     "Action",
+     "Crime",
+     "Drama"
+    ],
+    "similarity": 0.1779,
+    "matchPercent": 69,
+    "matchLabel": "Good match",
+    "reasons": [
+     "Same director: Christopher Nolan",
+     "Similar themes: hero, crime, loss",
+     "Shared genres: Action"
+    ]
+   },
+   {
+    "imdbID": "tt0278504",
+    "title": "Insomnia",
+    "year": "2002",
+    "poster": "https://image.tmdb.org/t/p/w342/zb0D3vfjcPFvuyHp1mFPOIcYJWH.jpg",
+    "rating": 6.8,
+    "overview": "Two Los Angeles homicide detectives are dispatched to a northern town where the sun doesn't set to investigate the methodical murder of a local teen.",
+    "genres": [
+     "Crime",
+     "Mystery",
+     "Thriller"
+    ],
+    "similarity": 0.1796,
+    "matchPercent": 69,
+    "matchLabel": "Good match",
+    "reasons": [
+     "Same director: Christopher Nolan",
+     "Shared genres: Mystery, Thriller"
+    ]
+   },
+   {
+    "imdbID": "tt2337841",
+    "title": "Bottom of the World",
+    "year": "2017",
+    "poster": "https://image.tmdb.org/t/p/w342/wUgO5MVsdFIqwvuako55rnfoM1Y.jpg",
+    "rating": 5.5,
+    "overview": "A mysterious disappearance of a young woman leads her boyfriend on a journey for truth and perhaps his own unknown reality in this dark, hypnotic mystery that transcends the...",
+    "genres": [
+     "Drama",
+     "Mystery",
+     "Thriller"
+    ],
+    "similarity": 0.1986,
+    "matchPercent": 65,
+    "matchLabel": "Good match",
+    "reasons": [
+     "Similar themes: subconsciousness, redemption",
+     "Shared genres: Mystery, Thriller"
+    ]
+   }
+  ]
+ },
+ "for_you_popular": {
+  "strategy": "popular",
+  "movies": [
+   {
+    "imdbID": "tt0111161",
+    "title": "The Shawshank Redemption",
+    "year": "1994",
+    "poster": "https://image.tmdb.org/t/p/w342/9O7gLzmreU0nGkIB6K3BsJbzvNv.jpg",
+    "rating": 8.5,
+    "overview": "Framed in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison, where he puts his accounting...",
+    "genres": [
+     "Drama",
+     "Crime"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Highly rated by viewers"
+    ]
+   },
+   {
+    "imdbID": "tt0068646",
+    "title": "The Godfather",
+    "year": "1972",
+    "poster": "https://image.tmdb.org/t/p/w342/rPdtLWNsZmAtoZl9PK7S2wE3qiS.jpg",
+    "rating": 8.5,
+    "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an...",
+    "genres": [
+     "Drama",
+     "Crime"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Highly rated by viewers"
+    ]
+   },
+   {
+    "imdbID": "tt0468569",
+    "title": "The Dark Knight",
+    "year": "2008",
+    "poster": "https://image.tmdb.org/t/p/w342/1hRoyzDtpgMU7Dz4JF22RANzQO7.jpg",
+    "rating": 8.3,
+    "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal...",
+    "genres": [
+     "Drama",
+     "Action",
+     "Crime",
+     "Thriller"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Highly rated by viewers"
+    ]
+   },
+   {
+    "imdbID": "tt0137523",
+    "title": "Fight Club",
+    "year": "1999",
+    "poster": "https://image.tmdb.org/t/p/w342/adw6Lq9FiC9zjYEpOqfq03ituwp.jpg",
+    "rating": 8.3,
+    "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight...",
+    "genres": [
+     "Drama"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Highly rated by viewers"
+    ]
+   },
+   {
+    "imdbID": "tt0110912",
+    "title": "Pulp Fiction",
+    "year": "1994",
+    "poster": "https://image.tmdb.org/t/p/w342/dM2w364MScsjFf8pfMbaWUcWrR.jpg",
+    "rating": 8.3,
+    "overview": "A burger-loving hit man, his philosophical partner, a drug-addled gangster's moll and a washed-up boxer converge in this sprawling, comedic crime caper. Their adventures unfurl...",
+    "genres": [
+     "Thriller",
+     "Crime"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Highly rated by viewers"
+    ]
+   },
+   {
+    "imdbID": "tt0109830",
+    "title": "Forrest Gump",
+    "year": "1994",
+    "poster": "https://image.tmdb.org/t/p/w342/yE5d3BUhE8hCnkMUJOo1QDoOGNz.jpg",
+    "rating": 8.2,
+    "overview": "A man with a low IQ has accomplished great things in his life and been present during significant historic events - in each case, far exceeding what anyone imagined he could...",
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Highly rated by viewers"
+    ]
+   },
+   {
+    "imdbID": "tt0108052",
+    "title": "Schindler's List",
+    "year": "1993",
+    "poster": "https://image.tmdb.org/t/p/w342/yPisjyLweCl1tbgwgtzBCNCBle.jpg",
+    "rating": 8.3,
+    "overview": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
+    "genres": [
+     "Drama",
+     "History",
+     "War"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Highly rated by viewers"
+    ]
+   },
+   {
+    "imdbID": "tt2582802",
+    "title": "Whiplash",
+    "year": "2014",
+    "poster": "https://image.tmdb.org/t/p/w342/lIv1QinFqz4dlp5U4lQ6HaiskOZ.jpg",
+    "rating": 8.3,
+    "overview": "Under the direction of a ruthless instructor, a talented young drummer begins to pursue perfection at any cost, even his humanity.",
+    "genres": [
+     "Drama"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Highly rated by viewers"
+    ]
+   },
+   {
+    "imdbID": "tt1375666",
+    "title": "Inception",
+    "year": "2010",
+    "poster": "https://image.tmdb.org/t/p/w342/qmDpIHrmpJINaRKAfWQfftjCdyi.jpg",
+    "rating": 8.1,
+    "overview": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task...",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Science Fiction",
+     "Mystery",
+     "Adventure"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Highly rated by viewers"
+    ]
+   },
+   {
+    "imdbID": "tt0080684",
+    "title": "The Empire Strikes Back",
+    "year": "1980",
+    "poster": "https://image.tmdb.org/t/p/w342/6u1fYtxG5eqjhtCPDx04pJphQRW.jpg",
+    "rating": 8.2,
+    "overview": "The epic saga continues as Luke Skywalker, in hopes of defeating the evil Galactic Empire, learns the ways of the Jedi from aging master Yoda. But Darth Vader is more...",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Science Fiction"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Highly rated by viewers"
+    ]
+   }
+  ]
+ },
+ "for_you_science_fiction": {
+  "strategy": "genres_popular",
+  "movies": [
+   {
+    "imdbID": "tt1375666",
+    "title": "Inception",
+    "year": "2010",
+    "poster": "https://image.tmdb.org/t/p/w342/qmDpIHrmpJINaRKAfWQfftjCdyi.jpg",
+    "rating": 8.1,
+    "overview": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task...",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Science Fiction",
+     "Mystery",
+     "Adventure"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Popular in Science Fiction"
+    ]
+   },
+   {
+    "imdbID": "tt0080684",
+    "title": "The Empire Strikes Back",
+    "year": "1980",
+    "poster": "https://image.tmdb.org/t/p/w342/6u1fYtxG5eqjhtCPDx04pJphQRW.jpg",
+    "rating": 8.2,
+    "overview": "The epic saga continues as Luke Skywalker, in hopes of defeating the evil Galactic Empire, learns the ways of the Jedi from aging master Yoda. But Darth Vader is more...",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Science Fiction"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Popular in Science Fiction"
+    ]
+   },
+   {
+    "imdbID": "tt0816692",
+    "title": "Interstellar",
+    "year": "2014",
+    "poster": "https://image.tmdb.org/t/p/w342/nBNZadXqJSdt05SHLqgT0HuC5Gm.jpg",
+    "rating": 8.1,
+    "overview": "Interstellar chronicles the adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast...",
+    "genres": [
+     "Adventure",
+     "Drama",
+     "Science Fiction"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Popular in Science Fiction"
+    ]
+   },
+   {
+    "imdbID": "tt0076759",
+    "title": "Star Wars",
+    "year": "1977",
+    "poster": "https://image.tmdb.org/t/p/w342/btTdmkgIvOi0FFip1sPuZI2oQG6.jpg",
+    "rating": 8.1,
+    "overview": "Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo...",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Science Fiction"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Popular in Science Fiction"
+    ]
+   },
+   {
+    "imdbID": "tt0088763",
+    "title": "Back to the Future",
+    "year": "1985",
+    "poster": "https://image.tmdb.org/t/p/w342/pTpxQB1N0waaSc3OSn0e9oc8kx9.jpg",
+    "rating": 8.0,
+    "overview": "Eighties teenager Marty McFly is accidentally sent back in time to 1955, inadvertently disrupting his parents' first meeting and attracting his mother's romantic interest....",
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Science Fiction",
+     "Family"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Popular in Science Fiction"
+    ]
+   },
+   {
+    "imdbID": "tt2015381",
+    "title": "Guardians of the Galaxy",
+    "year": "2014",
+    "poster": "https://image.tmdb.org/t/p/w342/y31QB9kn3XSudA15tV7UWQ9XLuW.jpg",
+    "rating": 7.9,
+    "overview": "Light years from Earth, 26 years after being abducted, Peter Quill finds himself the prime target of a manhunt after discovering an orb wanted by Ronan the Accuser.",
+    "genres": [
+     "Action",
+     "Science Fiction",
+     "Adventure"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Popular in Science Fiction"
+    ]
+   },
+   {
+    "imdbID": "tt0133093",
+    "title": "The Matrix",
+    "year": "1999",
+    "poster": "https://image.tmdb.org/t/p/w342/hEpWvX6Bp79eLxY1kX5ZZJcme5U.jpg",
+    "rating": 7.9,
+    "overview": "Set in the 22nd century, The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful computers who now rule the...",
+    "genres": [
+     "Action",
+     "Science Fiction"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Popular in Science Fiction"
+    ]
+   },
+   {
+    "imdbID": "tt0066921",
+    "title": "A Clockwork Orange",
+    "year": "1971",
+    "poster": "https://image.tmdb.org/t/p/w342/kgAi87gyx6b4oGJYSC36tVkJyJu.jpg",
+    "rating": 8.0,
+    "overview": "Demonic gang-leader Alex goes on the spree of rape, mugging and murder with his pack of \"droogs\". But he's a boy who also likes Beethoven's Ninth and a bit of \"the old in-out,...",
+    "genres": [
+     "Science Fiction",
+     "Drama"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Popular in Science Fiction"
+    ]
+   },
+   {
+    "imdbID": "tt0086190",
+    "title": "Return of the Jedi",
+    "year": "1983",
+    "poster": "https://image.tmdb.org/t/p/w342/jx5p0aHlbPXqe3AH9G15NvmWaqQ.jpg",
+    "rating": 7.9,
+    "overview": "As Rebel leaders map their strategy for an all-out attack on the Emperor's newer, bigger Death Star. Han Solo remains frozen in the cavernous desert fortress of Jabba the Hutt,...",
+    "genres": [
+     "Adventure",
+     "Action",
+     "Science Fiction"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Popular in Science Fiction"
+    ]
+   },
+   {
+    "imdbID": "tt0078748",
+    "title": "Alien",
+    "year": "1979",
+    "poster": "https://image.tmdb.org/t/p/w342/2h00HrZs89SL3tXB4nbkiM7BKHs.jpg",
+    "rating": 7.9,
+    "overview": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber...",
+    "genres": [
+     "Horror",
+     "Action",
+     "Thriller",
+     "Science Fiction"
+    ],
+    "similarity": null,
+    "matchPercent": null,
+    "matchLabel": null,
+    "reasons": [
+     "Popular in Science Fiction"
+    ]
+   }
+  ]
+ },
+ "for_you_after_dark_knight": {
+  "strategy": "personalized",
+  "movies": [
+   {
+    "imdbID": "tt1345836",
+    "title": "The Dark Knight Rises",
+    "year": "2012",
+    "poster": "https://image.tmdb.org/t/p/w342/dEYnvnUfXrqvqeRSqvIEtmzhoA8.jpg",
+    "rating": 7.6,
+    "overview": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by...",
+    "genres": [
+     "Action",
+     "Crime",
+     "Drama",
+     "Thriller"
+    ],
+    "similarity": 0.5153,
+    "matchPercent": 99,
+    "matchLabel": "Great match",
+    "reasons": [
+     "Because you liked The Dark Knight"
+    ]
+   },
+   {
+    "imdbID": "tt0372784",
+    "title": "Batman Begins",
+    "year": "2005",
+    "poster": "https://image.tmdb.org/t/p/w342/dr6x4GyyegBWtinPBzipY02J2lV.jpg",
+    "rating": 7.5,
+    "overview": "Driven by tragedy, billionaire Bruce Wayne dedicates his life to uncovering and defeating the corruption that plagues his home, Gotham City.  Unable to work within the system,...",
+    "genres": [
+     "Action",
+     "Crime",
+     "Drama"
+    ],
+    "similarity": 0.4673,
+    "matchPercent": 99,
+    "matchLabel": "Great match",
+    "reasons": [
+     "Because you liked The Dark Knight"
+    ]
+   },
+   {
+    "imdbID": "tt1569923",
+    "title": "Batman: Under the Red Hood",
+    "year": "2010",
+    "poster": "https://image.tmdb.org/t/p/w342/78kjgspmLLOm2Glgpzqo9cS4GpI.jpg",
+    "rating": 7.6,
+    "overview": "Batman faces his ultimate challenge as the mysterious Red Hood takes Gotham City by firestorm. One part vigilante, one part criminal kingpin, Red Hood begins cleaning up Gotham...",
+    "genres": [
+     "Action",
+     "Animation"
+    ],
+    "similarity": 0.2459,
+    "matchPercent": 89,
+    "matchLabel": "Great match",
+    "reasons": [
+     "Because you liked The Dark Knight"
+    ]
+   },
+   {
+    "imdbID": "tt0096895",
+    "title": "Batman",
+    "year": "1989",
+    "poster": "https://image.tmdb.org/t/p/w342/kBf3g9crrADGMc2AMAMlLBgSm2h.jpg",
+    "rating": 7.0,
+    "overview": "The Dark Knight of Gotham City begins his war on crime with his first major enemy being the clownishly homicidal Joker, who has seized control of Gotham's underworld.",
+    "genres": [
+     "Fantasy",
+     "Action"
+    ],
+    "similarity": 0.2297,
+    "matchPercent": 84,
+    "matchLabel": "Great match",
+    "reasons": [
+     "Because you liked The Dark Knight"
+    ]
+   },
+   {
+    "imdbID": "tt0103776",
+    "title": "Batman Returns",
+    "year": "1992",
+    "poster": "https://image.tmdb.org/t/p/w342/jX5THE1yW3zTdeD9dupcIyQvKiG.jpg",
+    "rating": 6.6,
+    "overview": "Having defeated the Joker, Batman now faces the Penguin - a warped and deformed individual who is intent on being accepted into Gotham society. Crooked businessman Max Schreck...",
+    "genres": [
+     "Action",
+     "Fantasy"
+    ],
+    "similarity": 0.2325,
+    "matchPercent": 84,
+    "matchLabel": "Great match",
+    "reasons": [
+     "Because you liked The Dark Knight"
+    ]
+   },
+   {
+    "imdbID": "tt4729754",
+    "title": "Batman Unlimited: Monster Mayhem",
+    "year": "2015",
+    "poster": "https://image.tmdb.org/t/p/w342/rr6uzCps5u8ZGfYc62XGrkHorqh.jpg",
+    "rating": 6.0,
+    "overview": "The Joker is aided in his Halloween quest to render modern technology useless and take over Gotham City by Solomon Grundy, Silver Banshee, Clayface and Scarecrow.",
+    "genres": [
+     "Action",
+     "Animation",
+     "Family"
+    ],
+    "similarity": 0.238,
+    "matchPercent": 78,
+    "matchLabel": "Great match",
+    "reasons": [
+     "Because you liked The Dark Knight"
+    ]
+   },
+   {
+    "imdbID": "tt0154506",
+    "title": "Following",
+    "year": "1998",
+    "poster": "https://image.tmdb.org/t/p/w342/uoWnnSlUIWjqUXxfIej3ucAxg7J.jpg",
+    "rating": 7.2,
+    "overview": "A struggling, unemployed young writer takes to following strangers around the streets of London, ostensibly to find inspiration for his new novel.",
+    "genres": [
+     "Crime",
+     "Drama",
+     "Thriller"
+    ],
+    "similarity": 0.2112,
+    "matchPercent": 78,
+    "matchLabel": "Great match",
+    "reasons": [
+     "Because you liked The Dark Knight"
+    ]
+   },
+   {
+    "imdbID": "tt0482571",
+    "title": "The Prestige",
+    "year": "2006",
+    "poster": "https://image.tmdb.org/t/p/w342/5MXyQfz8xUP3dIFPTubhTsbFY6N.jpg",
+    "rating": 8.0,
+    "overview": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly...",
+    "genres": [
+     "Drama",
+     "Mystery",
+     "Thriller"
+    ],
+    "similarity": 0.2003,
+    "matchPercent": 76,
+    "matchLabel": "Great match",
+    "reasons": [
+     "Because you liked The Dark Knight"
+    ]
+   },
+   {
+    "imdbID": "tt5612702",
+    "title": "LEGO DC Comics Super Heroes: Justice League - Gotham City Breakout",
+    "year": "2016",
+    "poster": "https://image.tmdb.org/t/p/w342/rsONvWVId7reQKbAtPtoPukAUF2.jpg",
+    "rating": 7.0,
+    "overview": "The caped crusader reluctantly agrees to let Batgirl and Nightwing take him on a long overdue vacation from crime-fighting, while Superman and the Justice League watch over...",
+    "genres": [
+     "Adventure",
+     "Animation",
+     "Action"
+    ],
+    "similarity": 0.2146,
+    "matchPercent": 74,
+    "matchLabel": "Good match",
+    "reasons": [
+     "Because you liked The Dark Knight"
+    ]
+   },
+   {
+    "imdbID": "tt0143127",
+    "title": "Batman & Mr. Freeze: SubZero",
+    "year": "1998",
+    "poster": "https://image.tmdb.org/t/p/w342/6Leq7SqNEuCNVr3fiykDVWf6Z8g.jpg",
+    "rating": 6.9,
+    "overview": "When a desperate Mr. Freeze, to save his dying wife, kidnaps Barbara (Batgirl) Gordon as an involuntary organ donor, Batman and Robin must find her before the operation can begin.",
+    "genres": [
+     "Animation",
+     "Action",
+     "Crime"
+    ],
+    "similarity": 0.2064,
+    "matchPercent": 74,
+    "matchLabel": "Good match",
+    "reasons": [
+     "Because you liked The Dark Knight"
+    ]
+   }
+  ]
+ }
+}

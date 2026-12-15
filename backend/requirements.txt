@@ -1,0 +1,9 @@
+# Runtime dependencies (tested with the versions in the comments)
+fastapi>=0.115          # 0.168.1
+uvicorn>=0.30           # 0.54.0
+httpx>=0.27             # 0.29.0
+pandas>=2.2             # 3.0.5
+numpy>=1.26             # 2.5.3
+scipy>=1.12             # 1.18.1
+scikit-learn>=1.4       # 1.9.1  (English stop-word list; also used to cross-check the maths in tests)
+python-dotenv>=1.0      # 1.2.3

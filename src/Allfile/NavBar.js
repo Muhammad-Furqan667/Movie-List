@@ -13,7 +13,9 @@ export function NavBar({ children }) {
 function Logo() {
   return (
     <div className="logo">
-      <span role="img">🍿</span>
+      <span role="img" aria-label="popcorn">
+        🍿
+      </span>
       <h1>usePopcorn</h1>
     </div>
   );
@@ -22,8 +24,11 @@ function Logo() {
 export function Search({ query, setQuery }) {
   const inputEl = useRef(null);
 
-  useKey("Enter", function () {
+  // Pressing Enter anywhere jumps to the search box and clears it, except when
+  // Enter is being used to activate a button or link.
+  useKey("Enter", function (e) {
     if (document.activeElement === inputEl.current) return;
+    if (e?.target?.closest?.("button, a, input, textarea, select, [role='button']")) return;
     inputEl.current.focus();
     setQuery("");
   });
@@ -33,16 +38,26 @@ export function Search({ query, setQuery }) {
       className="search"
       type="text"
       placeholder="Search movies..."
+      aria-label="Search movies"
       value={query}
       onChange={(e) => setQuery(e.target.value)}
       ref={inputEl}
     />
   );
 }
-export function NumResult({ movies }) {
+export function NumResult({ movies, total }) {
+  const shown = movies.length;
   return (
     <p className="num-results">
-      Found <strong>{movies.length}</strong> results
+      {total > shown ? (
+        <>
+          Showing <strong>{shown}</strong> of <strong>{total}</strong> results
+        </>
+      ) : (
+        <>
+          Found <strong>{shown}</strong> results
+        </>
+      )}
     </p>
   );
 }

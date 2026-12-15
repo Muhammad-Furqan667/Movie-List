@@ -1,4 +1,5 @@
-import { average } from "./App V3";
+import { Poster } from "./ui";
+import { average } from "./utils";
 
 export function WatchedSummary({ watched }) {
   const avgImdbRating = average(watched.map((movie) => movie.imdbRating));
@@ -34,20 +35,20 @@ export function WatchedmovieList({ watched, onDelete }) {
   return (
     <ul className="list">
       {watched.map((movie) => (
-        <WatchedMovie movie={movie} onDelete={onDelete} />
+        <WatchedMovie key={movie.imdbID} movie={movie} onDelete={onDelete} />
       ))}
     </ul>
   );
 }
 function WatchedMovie({ movie, onDelete }) {
   return (
-    <li key={movie.imdbID}>
-      <img src={movie.poster} alt={`${movie.title} poster`} />
+    <li>
+      <Poster src={movie.poster} title={movie.title} />
       <h3>{movie.title}</h3>
       <div>
         <p>
           <span>⭐️</span>
-          <span>{movie.imdbRating}</span>
+          <span>{movie.imdbRating ?? "N/A"}</span>
         </p>
         <p>
           <span>🌟</span>
@@ -55,9 +56,13 @@ function WatchedMovie({ movie, onDelete }) {
         </p>
         <p>
           <span>⏳</span>
-          <span>{movie.runtime} min</span>
+          <span>{movie.runtime ? `${movie.runtime} min` : "N/A"}</span>
         </p>
-        <button className="btn-delete" onClick={() => onDelete(movie.imdbID)}>
+        <button
+          className="btn-delete"
+          aria-label={`Remove ${movie.title}`}
+          onClick={() => onDelete(movie.imdbID)}
+        >
           X
         </button>
       </div>

@@ -1,11 +1,12 @@
 import { useEffect } from "react";
 
+// Runs `action(event)` when `key` is pressed anywhere on the page.
 export function useKey(key, action) {
   useEffect(
     function () {
       function callBack(e) {
         if (e.code.toLowerCase() === key.toLowerCase()) {
-          action();
+          action(e);
         }
       }
       document.addEventListener("keydown", callBack);

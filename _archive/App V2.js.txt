@@ -5,7 +5,7 @@ import { useMovies } from "./Allfile/useMovies";
 import { useLocalStorageState } from "./Allfile/useLocalStorage";
 import { useKey } from "./Allfile/useKey";
 
-const KEY = "f84fc31d";
+const KEY = "REMOVED-use-the-backend-proxy";
 export default function App() {
   const [query, setQuery] = useState("");
   const [selectedID, setSelectedID] = useState(null);
